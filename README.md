@@ -6,8 +6,7 @@ Aplikasi desktop untuk memilih satu titik awal dan beberapa titik tujuan di peta
  
 ## Demo
  
-- Video simulasi: *(tempel tautan video atau GIF rekaman layar Anda di sini)*
-- Simulasi interaktif versi web (opsional): *(tempel tautan jika ikut dikumpulkan)*
+- Video simulasi: 
  
 ## Cara menjalankan
  
