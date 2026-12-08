@@ -6,7 +6,7 @@ Aplikasi desktop untuk memilih satu titik awal dan beberapa titik tujuan di peta
  
 ## Demo
  
-- Video simulasi: 
+- Video simulasi: https://youtu.be/PgxGq8wlTO8
  
 ## Cara menjalankan
  
@@ -112,10 +112,3 @@ g = n.build_graph()
 legs, total, _ = n.plan_order(g, 1, [9, 4, 6])
 print(round(total, 1))  # 22.2
 ```
- 
-## Materi EAS yang tercakup
- 
-- **Graph**: peta jalan sebagai graf berbobot (adjacency list)
-- **Greedy Algorithm**: mode terdekat dulu
-- **Dijkstra**: jarak dan jalur terpendek dengan priority queue
-- **BFS, DFS, Tree**: tidak dipakai langsung di aplikasi ini. Untuk belajar, bandingkan BFS (graf tak berbobot, jumlah ruas terkecil) dengan Dijkstra pada graf yang sama.
